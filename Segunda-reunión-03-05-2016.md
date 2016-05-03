@@ -2,7 +2,7 @@ Decisiones de integración. Orden en el que se se tendrían que ejecutar los mó
 
 Participantes:
 
-Gabriela
-Cecilia
-Johan
-Damián
+* Gabriela
+* Cecilia
+* Johan
+* Damián
